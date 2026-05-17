@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.services.ai_service import AIService
-
+from app.routers import hotdeal
 app = FastAPI(
     title="BMAD AI Service API",
     description="FastAPI server for AI logic and video classification",
@@ -25,4 +25,5 @@ async def root():
 async def health_check():
     return {"status": "healthy"}
 
-# 추가적인 라우터와 로직은 여기에 구현 예정
+# 라우터 등록
+app.include_router(hotdeal.router, prefix="/api/v1/hotdeals", tags=["Hotdeals"])
