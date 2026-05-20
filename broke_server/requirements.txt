@@ -8,3 +8,5 @@ httpx
 beautifulsoup4
 supabase
 google-generativeai
+pytest
+pytest-asyncio

@@ -30,12 +30,12 @@ class HotdealCrawlerService:
             rows = soup.select("tr.list1, tr.list0")
             
             for row in rows:
-                title_elem = row.select_first("font.list_title")
+                title_elem = row.select_one("font.list_title")
                 if not title_elem:
                     continue
                     
                 title = title_elem.text.strip()
-                link_elem = row.select_first("a")
+                link_elem = row.select_one("a")
                 link = "https://www.ppomppu.co.kr/zboard/" + link_elem['href'] if link_elem else ""
                 
                 # 상세 페이지 내용을 임의로 조합하여 임베딩 소스로 활용
