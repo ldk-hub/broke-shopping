@@ -1,23 +1,34 @@
-# Broke Shopping (거지쇼핑) - AI Video Service MVP
+# LDK-HUB: AI Weekly (AI위클리) 포트폴리오
 
-거지쇼핑 앱 프로젝트입니다.
+<div align="center">
+  <img src="https://img.shields.io/badge/Main_Project-AI_Weekly-blue?style=for-the-badge" alt="Main Project" />
+</div>
 
-## 아키텍처 (Architecture)
-- **Frontend**: Flutter
-- **Backend (BaaS)**: Supabase (Auth, DB, Storage)
-- **AI Logic Server**: FastAPI (Google Cloud Run)
-- **AI Model**: OpenAI API
+## 🚀 메인 프로젝트: AI위클리 (AI Weekly)
 
-## 프로젝트 구조 (Project Structure)
-- `/broke_app`: Flutter 프로젝트 (준비 중)
-- `/broke_server`: AI 엔진 및 비즈니스 로직 서버
-- `/supabase`: 데이터베이스 스키마 및 RLS 설정
-- `/docs`: 기획 및 설계 문서
+**"매일 쏟아지는 AI 정보의 홍수, 피로도 없이 핵심만 한 눈에!"**
 
-## 시작하기
-### AI Server 실행
-```bash
-cd broke_server
-pip install -r requirements.txt
-uvicorn main:app --reload
-```
+AI위클리는 매일 쏟아지는 방대한 AI 모델 릴리스, 연구, 제품, 산업 소식과 매주 새롭게 등장하는 Claude Code 플러그인 생태계를 100% 자동화된 파이프라인으로 수집하고 큐레이션하여 제공하는 **종합 AI 기술 동향 대시보드**입니다.
+
+### 🔗 바로가기
+- **[🌐 웹사이트 (AI위클리 대시보드)](https://ldk-hub.github.io/ai-weekly/)**
+- **[📂 소스 코드 및 저장소](./ai-weekly)**
+
+### 💡 주요 기능 및 매력 포인트 (3대장)
+1. **📰 데일리뉴스 (매일 아침 3줄 요약)**
+   - GeekNews, Hacker News, X(Twitter), Threads 등 파편화된 매체의 정보를 매일 크롤링
+   - **Gemini API**를 통해 가장 중요한 핫이슈를 선별하고, 바쁜 현대인을 위해 직관적인 3줄 요약 제공
+2. **🧩 인기 플러그인 (GitHub 주간 인덱스)**
+   - 매주 쏟아지는 Claude Code 도구와 플러그인들을 수집하여 '이번 주 뜨는 도구'와 '이미 검증된 클래식 도구'로 분류
+   - **Claude Code 5중 서브에이전트**의 릴레이 분석(4축 가중 점수 시스템)을 거쳐 퀄리티가 보장된 리포지토리만 노출
+3. **📚 스터디 (심층 학습 큐레이션)**
+   - 휘발성 뉴스뿐만 아니라, 오랫동안 곁에 두고 읽어야 할 파운데이션 논문, 아키텍처 아티클, 공식 문서 등을 제공
+   - "뉴스는 가볍게, 스터디는 무겁게" 컨셉으로 AI 개발자와 기획자의 기본기를 다지는 리딩 리스트
+
+### ⚙️ 기술적 특징
+- **100% Agent-Driven Automation**: 모든 크롤링, 큐레이션, 필터링, 정적 사이트 배포 준비 과정이 사람의 개입 없이 AI 에이전트와 스크립트에 의해 전자동으로 처리됩니다.
+- **안티봇 우회 크롤링**: Playwright 기반의 로컬 세션 연동으로 까다로운 소셜 미디어 피드까지 무손실 수집을 구현했습니다.
+- **정적 웹 최적화**: 별도의 무거운 백엔드 서버 없이, `JSON` 데이터 파일과 순수 HTML/JS 만으로 극강의 성능을 내는 SPA(Single Page Application) 형태로 배포됩니다.
+
+---
+*기존에 진행되었던 '거지쇼핑(Broke Shopping)' 프로젝트는 현재 아카이브/보류 상태이며, 현재 LDK-HUB의 최우선 주력 포트폴리오는 **AI위클리**입니다.*

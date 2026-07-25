@@ -16,8 +16,8 @@ class EmbeddingService:
             
             # API 키가 없으면 로컬 테스트용 더미 벡터 반환
             if not settings.GEMINI_API_KEY:
-                logger.warning("GEMINI_API_KEY is not set. Returning dummy embedding.")
-                return [0.0] * 1536
+                logger.warning("GEMINI_API_KEY is not set. Returning dummy embedding (768 dim).")
+                return [0.0] * 768
 
             result = genai.embed_content(
                 model="models/text-embedding-004",
